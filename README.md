@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # ✍️ human-pen.skill
@@ -106,15 +108,11 @@ python3 scripts/blacklist-scanner.py your-article.md
 ### AI高频词扫描器
 
 ```bash
-# 基础扫描
+# 扫描文章
 python3 scripts/blacklist-scanner.py your-article.md
-
-# 带详细定位
-python3 scripts/blacklist-scanner.py your-article.md -v
-
-# 指定自定义黑名单
-python3 scripts/blacklist-scanner.py your-article.md -b my-blacklist.txt
 ```
+
+> 💡 提示：当前版本仅支持基础扫描。脚本执行完毕后会返回退出码（`0` 表示无命中，`1` 表示有命中），可直接用于 CI/CD 自动化预检。
 
 ### 扫描示例输出
 ```
